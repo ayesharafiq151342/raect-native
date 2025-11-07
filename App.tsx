@@ -1,13 +1,12 @@
-import { ScreenContent } from 'components/ScreenContent';
-import { StatusBar } from 'expo-status-bar';
+import "./global.css"
+import { Text, View } from "react-native"
 
-import './global.css';
-
-export default function App() {
-  return (
-    <>
-      <ScreenContent title="Home" path="App.tsx"></ScreenContent>
-      <StatusBar style="auto" />
-    </>
-  );
+export default function App(){
+return(
+    <View className="flex items-center justify-center bg-purple-400 w-full">
+    <Text className="bg-white rounded-2xl p-6 shadow-lg  text-black  text-xl  hover:bg-purple-200" >
+Ash Learning
+    </Text>
+  </View>
+)
 }
